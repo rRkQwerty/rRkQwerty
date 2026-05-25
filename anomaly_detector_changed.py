@@ -1,7 +1,7 @@
 """
 Запуск:
     pip install streamlit pandas numpy matplotlib
-    streamlit run anomaly_detector.py
+    streamlit run anomaly_detector_changed.py
 """
 
 from __future__ import annotations
